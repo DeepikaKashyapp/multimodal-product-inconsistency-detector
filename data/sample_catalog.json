@@ -1,0 +1,72 @@
+[
+  {
+    "product_id": "P001",
+    "title": "Red Running Sneakers for Men - Lightweight Athletic Shoes",
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "category": "Footwear",
+    "label": "consistent"
+  },
+  {
+    "product_id": "P002",
+    "title": "Stainless Steel Coffee Mug - 16oz Insulated Travel Cup",
+    "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+    "category": "Kitchen",
+    "label": "mismatch"
+  },
+  {
+    "product_id": "P003",
+    "title": "Wireless Noise Cancelling Headphones - Bluetooth 5.0",
+    "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+    "category": "Electronics",
+    "label": "consistent"
+  },
+  {
+    "product_id": "P004",
+    "title": "Leather Wallet for Men - Slim RFID Blocking Bifold",
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "category": "Accessories",
+    "label": "mismatch"
+  },
+  {
+    "product_id": "P005",
+    "title": "Yoga Mat - Non-Slip Exercise Mat 6mm Thick",
+    "image_url": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400",
+    "category": "Sports",
+    "label": "consistent"
+  },
+  {
+    "product_id": "P006",
+    "title": "Mechanical Keyboard - RGB Backlit Tenkeyless",
+    "image_url": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400",
+    "category": "Electronics",
+    "label": "consistent"
+  },
+  {
+    "product_id": "P007",
+    "title": "Luxury Perfume Bottle - Floral Fragrance for Women",
+    "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400",
+    "category": "Beauty",
+    "label": "mismatch"
+  },
+  {
+    "product_id": "P008",
+    "title": "Ceramic Plant Pot - Modern Minimalist Indoor Planter",
+    "image_url": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400",
+    "category": "Home & Garden",
+    "label": "consistent"
+  },
+  {
+    "product_id": "P009",
+    "title": "Gaming Mouse - 12000 DPI Optical RGB Mouse",
+    "image_url": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400",
+    "category": "Electronics",
+    "label": "consistent"
+  },
+  {
+    "product_id": "P010",
+    "title": "Women's Sunglasses - Polarized UV400 Cat Eye",
+    "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+    "category": "Accessories",
+    "label": "mismatch"
+  }
+]

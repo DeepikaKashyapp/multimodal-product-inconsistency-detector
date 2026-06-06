@@ -1,0 +1,26 @@
+# ============================================================
+#  Multimodal Product Inconsistency Detector — Configuration
+# ============================================================
+
+model:
+  name: "openai/clip-vit-base-patch32"   # HuggingFace model ID
+  device: "cuda"                          # "cuda" or "cpu"
+
+similarity:
+  threshold: 0.25                         # Listings below this are flagged
+  metric: "cosine"                        # Similarity metric
+
+inference:
+  batch_size: 32
+  image_size: 224                         # CLIP input resolution
+
+data:
+  catalog_path: "data/sample_catalog.json"
+  output_dir: "outputs/"
+  report_filename: "inconsistency_report.csv"
+
+visualization:
+  top_k_mismatches: 10                    # Display top-K flagged items
+  color_consistent: "#2ecc71"
+  color_mismatch: "#e74c3c"
+  figure_dpi: 150
