@@ -1,3 +1,6 @@
+# Web App
+streamlit>=1.32.0
+
 # Core ML & Deep Learning
 torch>=2.0.0
 torchvision>=0.15.0
